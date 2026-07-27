@@ -1,0 +1,15 @@
+[package]
+name = "mini_docker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nix = { version = "0.31.3", features = ["feature", "fs", "mount", "process", "sched"] }
+env_logger = "0.11.11"
+log = "0.4.33"
+uuid = { version = "1.24.0", features = ["v4"] }
+reqwest = { version = "0.13.4", features = ["blocking"] }
+anyhow = "1.0.104"
+tar = "0.4.46"
+flate2 = "1.1.9"
+caps = "0.5.6"
